@@ -1,0 +1,166 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F0F0F0;
+    color: #333;
+    line-height: 1.6;
+
+    
+    margin: 5vw;
+    padding: 5vw;
+    border-radius: 20px;
+    position: relative;
+    overflow: visible;
+    box-sizing: border-box;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    right: -15px;
+    bottom: -15px;
+    border-radius: 28px;
+    border: 15px solid;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(270deg, #004aad, #ff7f00, #004aad);
+    animation: borderAnim 6s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Animación del borde */
+@keyframes borderAnim {
+    0% { border-image-source: linear-gradient(270deg, #004aad, #ff7f00, #004aad); }
+    50% { border-image-source: linear-gradient(90deg, #ff7f00, #004aad, #ff7f00); }
+    100% { border-image-source: linear-gradient(270deg, #004aad, #ff7f00, #004aad); }
+}
+
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+img {
+    display: block;
+    margin:  auto;
+    width: 50%; 
+    max-width: 300px; 
+    height: auto;
+}
+
+
+p {
+    width: 90%;
+    margin: 20px auto;
+    font-size: 20px;
+    text-align: justify;
+}
+
+
+.titulo-aprender {
+    width: 90%;
+    margin: 20px auto;
+    font-size: 10px;
+    font-weight: bold;
+    color: #004aad;
+    text-align: center;
+}
+
+
+
+ol {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+ol li {
+    font-size: 20px; 
+    margin: 10px 0;
+    padding: 10px 25px;
+    border-left: 5px solid #004aad; 
+    border-radius: 5px;
+    width: 100%;           
+    max-width: 600px;      
+    background: linear-gradient(270deg, #004aad, #008cba, #00c4cc);
+    background-size: 600% 600%;
+    color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    animation: gradientMove 6s ease infinite;
+    border-radius: 25px; 
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+ol li:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+
+a {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    text-decoration: none;
+    background: #004aad;
+    color: #fff;
+    font-size: 20px; 
+    padding: 15px 25px; 
+    border-radius: 30px; 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25); 
+    transition: all 0.3s ease-in-out;
+}
+
+
+a:hover {
+    background: #0077ff;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+
+@media (max-width: 1024px) {
+    body {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    p, .titulo-aprender, ol {
+        width: 95%;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    img {
+        width: 60%;
+        max-width: 180px;
+    }
+
+    p, .titulo-aprender, ol {
+        width: 100%;
+        font-size: 0.95rem;
+    }
+
+    a {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+}

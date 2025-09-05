@@ -1,0 +1,159 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 20px;
+
+    background: linear-gradient(to right, #d0e8f2, #fdf6e3);
+    background-image: url('../Imagenes/patron-educativo.png'); 
+    background-repeat: repeat;
+    background-attachment: fixed;
+
+  
+    border: 1rem solid;
+    border-radius: 1.25rem;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(270deg, #004aad, #ff7f00, #004aad);
+    animation: borderAnim 6s linear infinite;
+}
+
+
+@keyframes borderAnim {
+    0% { border-image-source: linear-gradient(270deg, #004aad, #ff7f00, #004aad); }
+    50% { border-image-source: linear-gradient(90deg, #ff7f00, #004aad, #ff7f00); }
+    100% { border-image-source: linear-gradient(270deg, #004aad, #ff7f00, #004aad); }
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 2rem; 
+    font-weight: bold;
+    margin-bottom: 2.5rem;
+    background: linear-gradient(270deg, #004aad, #ff7f00, #004aad);
+    background-size: 600% 600%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: gradientAnim 6s ease infinite;
+}
+
+h2 {
+    text-align: center;
+    color: #004aad;
+    margin-top: 2rem;
+}
+
+@keyframes gradientAnim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+p {
+    width: 100%;
+    max-width: 800px;
+    margin: 1rem auto;
+    font-size: 20px;
+    text-align: justify;
+    padding: 0.8rem 1rem;
+    border-radius: 0.625rem;
+}
+
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 1rem auto;
+    border-radius: 0.625rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05) rotate(1deg);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
+}
+
+
+a {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    text-decoration: none;
+    background: #004aad;
+    color: #fff;
+    font-size: 20px; 
+    padding: 15px 25px; 
+    border-radius: 30px; 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease-in-out;
+}
+a:hover {
+    background: #0077ff;
+    transform: scale(1.05);
+    box-shadow: 0 0.375rem 0.75rem rgba(0,0,0,0.3);
+}
+
+
+.boton-office {
+    display: inline-block;
+    text-decoration: none;
+    background: #ff7f00;
+    color: #fff;
+    font-size: 1.25rem;
+    padding: 0.875rem 1.875rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.boton-office:hover {
+    background: #ff9900;
+    transform: scale(1.05);
+    box-shadow: 0 0.375rem 0.75rem rgba(0,0,0,0.3);
+}
+
+ol, ul {
+    width: 100%;
+    max-width: 800px;
+    margin: 1rem auto;
+    font-size: 20px;
+    padding: 1rem;
+    border-radius: 0.75rem;
+}
+
+ol li {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-left: 0.3125rem solid #004aad;
+    background: #f9f9f9;
+    border-radius: 0.375rem;
+}
+
+
+b {
+    color: #ff7f00;
+}
+
+
+br {
+    line-height: 1.5em;
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.2rem; }
+    p, ol, ul, a, .boton-office {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+    }
+    body {
+        margin: 0.5rem;
+        padding: 0.5rem;
+    }
+}
